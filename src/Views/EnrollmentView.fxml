@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.EnrollmentController">
+
+    <top>
+        <VBox spacing="10" alignment="CENTER">
+
+            <TextField fx:id="txtEnrollmentId"
+                       promptText="Enrollment ID"/>
+
+            <TextField fx:id="txtStudentId"
+                       promptText="Student ID"/>
+
+            <TextField fx:id="txtCourseId"
+                       promptText="Course ID"/>
+
+            <DatePicker fx:id="dpDate"/>
+
+            <HBox spacing="10" alignment="CENTER">
+
+                <Button text="Add"
+                        onAction="#addEnrollment"/>
+
+                <Button text="Update"
+                        onAction="#updateEnrollment"/>
+
+                <Button text="Delete"
+                        onAction="#deleteEnrollment"/>
+
+                <Button text="Refresh"
+                        onAction="#loadData"/>
+
+            </HBox>
+
+        </VBox>
+    </top>
+
+    <center>
+
+        <TableView fx:id="tableEnrollments">
+
+            <columns>
+
+                <TableColumn fx:id="colId"
+                             text="ID"/>
+
+                <TableColumn fx:id="colStudent"
+                             text="Student"/>
+
+                <TableColumn fx:id="colCourse"
+                             text="Course"/>
+
+                <TableColumn fx:id="colDate"
+                             text="Date"/>
+
+            </columns>
+
+        </TableView>
+
+    </center>
+
+</BorderPane>
